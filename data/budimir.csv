@@ -1,0 +1,39 @@
+Date,Day,Round,Venue,Result,Squad,Opponent,Start,Pos,Min,Gls,Ast,PK,PKatt,Sh,SoT,CrdY,CrdR,Touches,Tkl,Int,Blocks,xG,npxG,xAG,SCA,GCA,Cmp,Att,Cmp%,PrgP,Carries,PrgC,Att,Succ,Match Report
+2025-05-24,Sat,Matchweek 38,Away,D 1–1,Osasuna,Alavés,Y,FW,90,0,0,0,0,4,2,0,0,22,0,0,0,0.3,0.3,0,0,0,5,11,45.5,0,9,0,0,0,Match Report
+2025-05-11,Sun,Matchweek 35,Away,D 1–1,Osasuna,Betis,Y,FW,78,1,0,0,0,5,3,1,0,20,0,0,0,1,1,0,1,0,6,8,75,1,8,0,1,0,Match Report
+2025-05-03,Sat,Matchweek 34,Away,L 2–4,Osasuna,Villarreal,Y,FW,75,0,1,0,0,1,1,0,0,16,1,0,0,0,0,0.1,1,1,9,9,100,0,8,0,2,0,Match Report
+2025-04-20,Sun,Matchweek 32,Away,W 3–2,Osasuna,Valladolid,Y,FW,90,2,0,1,1,4,1,0,0,24,2,0,0,1.4,0.6,0,0,0,10,13,76.9,0,12,0,1,0,Match Report
+2025-04-07,Mon,Matchweek 30,Away,D 1–1,Osasuna,Leganés,Y,FW,87,0,0,0,0,4,2,0,0,27,0,0,1,1.4,1.4,0,0,0,6,15,40,0,9,1,0,0,Match Report
+2025-03-30,Sun,Matchweek 29,Away,D 0–0,Osasuna,Athletic Club,Y,FW,88,0,0,0,0,1,0,0,0,32,0,0,0,0,0,0,2,0,6,22,27.3,0,17,1,4,0,Match Report
+2025-03-27,Thu,Matchweek 27,Away,L 0–3,Osasuna,Barcelona,N,FW,31,0,0,0,0,1,0,0,0,8,1,0,0,0,0,0,0,0,2,5,40,0,2,0,0,0,Match Report
+2025-02-21,Fri,Matchweek 25,Away,L 0–1,Osasuna,Celta Vigo,Y,FW,90,0,0,0,0,4,0,0,0,18,0,0,2,0.2,0.2,0,1,0,6,7,85.7,1,7,0,2,0,Match Report
+2025-02-10,Mon,Matchweek 23,Away,D 1–1,Osasuna,Mallorca,Y,FW,90,0,0,0,0,0,0,0,0,25,0,0,1,0,0,0.3,3,0,7,17,41.2,0,10,0,0,0,Match Report
+2025-01-24,Fri,Matchweek 21,Away,D 1–1,Osasuna,Las Palmas,Y,FW,69,0,0,0,0,5,1,0,0,13,0,0,0,1.4,1.4,0,2,1,1,6,16.7,0,5,1,1,1,Match Report
+2025-01-12,Sun,Matchweek 19,Away,L 0–1,Osasuna,Atlético Madrid,N,FW,13,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,2,3,66.7,0,5,0,1,1,Match Report
+2024-12-14,Sat,Matchweek 17,Away,D 0–0,Osasuna,Espanyol,Y,FW,90,0,0,0,0,0,0,0,0,16,0,0,1,0,0,0.2,2,0,7,11,63.6,2,9,0,0,0,Match Report
+2024-12-02,Mon,Matchweek 15,Away,D 1–1,Osasuna,Sevilla,Y,FW,90,1,0,0,0,3,2,0,0,19,0,0,0,0.4,0.4,0,1,0,3,12,25,0,8,0,0,0,Match Report
+2024-11-09,Sat,Matchweek 13,Away,L 0–4,Osasuna,Real Madrid,Y,FW,70,0,0,0,0,0,0,0,0,9,0,0,2,0,0,0,0,0,1,2,50,0,2,0,0,0,Match Report
+2024-10-27,Sun,Matchweek 11,Away,W 2–0,Osasuna,Real Sociedad,Y,FW,88,1,0,0,0,3,1,0,0,32,0,0,0,0.6,0.6,0,1,0,12,20,60,0,21,3,1,0,Match Report
+2024-10-05,Sat,Matchweek 9,Away,D 1–1,Osasuna,Getafe,Y,FW,90,1,0,0,0,3,1,0,0,32,1,0,1,0.1,0.1,0.1,2,0,9,18,50,0,16,1,3,1,Match Report
+2024-09-24,Tue,Matchweek 7,Away,D 0–0,Osasuna,Valencia,N,FW,28,0,0,0,0,2,0,1,0,13,0,0,0,0.1,0.1,0,1,0,1,4,25,0,9,0,1,0,Match Report
+2024-09-16,Mon,Matchweek 5,Away,L 1–3,Osasuna,Rayo Vallecano,N,FW,25,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,4,5,80,0,2,0,0,0,Match Report
+2024-08-29,Thu,Matchweek 3,Away,L 0–4,Osasuna,Girona,Y,FW,57,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,1,4,25,0,3,0,0,0,Match Report
+2025-05-18,Sun,Matchweek 37,Home,W 2–0,Osasuna,Espanyol,Y,FW,77,1,0,0,0,4,1,0,0,16,0,0,1,0.2,0.2,0,2,0,4,7,57.1,1,12,0,1,0,Match Report
+2025-05-15,Thu,Matchweek 36,Home,W 2–0,Osasuna,Atlético Madrid,Y,FW,87,1,0,0,0,3,1,0,0,16,0,0,0,0.3,0.3,0,2,1,6,8,75,1,7,1,2,0,Match Report
+2025-04-24,Thu,Matchweek 33,Home,W 1–0,Osasuna,Sevilla,Y,FW,83,0,0,0,0,2,0,0,0,10,0,1,0,0.1,0.1,0,0,0,2,2,100,0,7,0,0,0,Match Report
+2025-04-13,Sun,Matchweek 31,Home,W 2–1,Osasuna,Girona,Y,FW,90,1,1,0,0,2,1,0,0,29,1,0,1,1.1,1.1,0.1,2,1,11,12,91.7,1,16,0,2,0,Match Report
+2025-03-16,Sun,Matchweek 28,Home,L 1–2,Osasuna,Getafe,Y,FW,90,1,0,1,1,4,0,0,0,23,0,0,0,1.3,0.5,0,2,1,8,13,61.5,1,15,3,1,0,Match Report
+2025-03-02,Sun,Matchweek 26,Home,D 3–3,Osasuna,Valencia,Y,FW,90,1,1,1,1,2,0,0,0,25,2,0,0,0.9,0.1,0.2,0,0,6,16,37.5,1,16,1,1,0,Match Report
+2025-02-15,Sat,Matchweek 24,Home,D 1–1,Osasuna,Real Madrid,Y,FW,86,1,0,1,1,2,0,0,0,16,0,0,0,0.9,0.3,0,2,2,4,6,66.7,0,8,0,3,2,Match Report
+2025-02-02,Sun,Matchweek 22,Home,W 2–1,Osasuna,Real Sociedad,Y,FW,85,2,0,0,0,4,3,1,0,24,3,0,0,0.4,0.4,0,1,0,7,11,63.6,1,11,1,1,0,Match Report
+2025-01-19,Sun,Matchweek 20,Home,D 1–1,Osasuna,Rayo Vallecano,Y,FW,90,0,0,0,0,1,1,0,0,30,0,0,1,0,0,0,0,0,9,19,47.4,1,11,2,3,0,Match Report
+2024-12-21,Sat,Matchweek 18,Home,L 1–2,Osasuna,Athletic Club,Y,FW,90,0,0,0,0,0,0,0,0,22,0,0,1,0,0,0,0,0,9,17,52.9,0,8,0,0,0,Match Report
+2024-12-08,Sun,Matchweek 16,Home,D 2–2,Osasuna,Alavés,Y,FW,90,1,0,0,0,3,2,1,0,23,2,0,0,0.7,0.7,0,1,1,7,11,63.6,0,10,0,2,0,Match Report
+2024-11-24,Sun,Matchweek 14,Home,D 2–2,Osasuna,Villarreal,Y,FW,86,2,0,1,1,1,1,0,0,20,1,0,0,0.9,0.1,0,2,2,5,12,41.7,1,11,0,2,1,Match Report
+2024-11-02,Sat,Matchweek 12,Home,W 1–0,Osasuna,Valladolid,Y,FW,84,1,0,1,1,7,0,0,0,34,0,0,2,1.4,0.7,0.2,5,1,10,17,58.8,6,18,1,0,0,Match Report
+2024-10-19,Sat,Matchweek 10,Home,L 1–2,Osasuna,Betis,Y,FW,90,0,0,0,0,5,2,0,0,23,1,0,0,0.6,0.6,0.2,1,0,6,12,50,1,12,1,0,0,Match Report
+2024-09-28,Sat,Matchweek 8,Home,W 4–2,Osasuna,Barcelona,Y,FW,76,2,0,1,1,2,1,0,0,22,0,0,2,1,0.2,0,1,1,9,11,81.8,0,13,1,1,0,Match Report
+2024-09-21,Sat,Matchweek 6,Home,W 2–1,Osasuna,Las Palmas,Y,FW,75,1,0,1,1,2,0,0,0,24,0,0,1,0.9,0.2,0,2,1,8,11,72.7,3,9,1,0,0,Match Report
+2024-09-01,Sun,Matchweek 4,Home,W 3–2,Osasuna,Celta Vigo,Y,FW,76,0,1,0,0,3,0,0,0,27,3,1,1,0.2,0.2,0.1,3,1,11,14,78.6,1,13,1,5,3,Match Report
+2024-08-24,Sat,Matchweek 2,Home,W 1–0,Osasuna,Mallorca,Y,FW,78,0,0,0,0,1,1,0,0,21,0,0,0,0,0,0,2,0,4,10,40,0,8,2,0,0,Match Report
+2024-08-17,Sat,Matchweek 1,Home,D 1–1,Osasuna,Leganés,Y,FW,90,0,0,0,0,3,1,0,0,39,2,0,1,0.2,0.2,0,1,0,15,25,60,1,13,1,2,1,Match Report
